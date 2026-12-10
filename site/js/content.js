@@ -1,9 +1,9 @@
 // 內容資料：所有說明文字與題目皆為「萬城多學」自編／改寫，不含教科書原文。
 // 標記 sample:true 者為「示意」，待提供教材後替換。
 export const SITE = {
-  name: '萬城多學跨領域學習島',
-  short: '萬城多學',
-  version: '0.1.0',
+  name: '嘉蘭國小跨領域學習島',
+  short: '嘉蘭國小',
+  version: '0.1.1',
   versionDate: '2026-12-09',
   author: '萬城多學',
   tagline: '一碗羹湯，走遍五座學習島。',
@@ -20,7 +20,6 @@ export const GRADES = [1, 2, 3, 4, 5, 6];
 export const GRADE_NAME = ['', '一', '二', '三', '四', '五', '六'];
 
 export const TRACKS = [
-  { id: 'eve', title: '平安夜的奇蹟', file: 'audio/christmas-eve-miracle.mp3' },
   { id: 'gold', title: 'Gold and Velvet', file: 'audio/gold-and-velvet.mp3' },
 ];
 
