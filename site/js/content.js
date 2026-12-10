@@ -3,8 +3,8 @@
 export const SITE = {
   name: '嘉蘭國小跨領域學習島',
   short: '嘉蘭國小',
-  version: '0.1.1',
-  versionDate: '2026-12-09',
+  version: '0.2.0',
+  versionDate: '2026-12-10',
   author: '萬城多學',
   tagline: '一碗羹湯，走遍五座學習島。',
   storageKey: 'wcds-island-v1',
